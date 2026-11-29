@@ -1,0 +1,102 @@
+* {
+    bg:             #ECEFF4;
+    bg-alt:         #E5E9F0;
+    fg:             #2E3440;
+    fg-muted:       #4C566A;
+    blue:           #5E81AC;
+    blue-light:     #81A1C1;
+    selected-bg:    #D8DEE9;
+
+    background-color: transparent;
+    text-color: @fg;
+
+    font: "JetBrainsMono Nerd Font 10";
+}
+
+window {
+    width: 480px;
+    border: 1px;
+    border-color: @blue-light;
+    border-radius: 5px;
+    background-color: @bg;
+    padding: 11px;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+    spacing: 8px;
+    background-color: transparent;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    background-color: @bg-alt;
+    border-radius: 4px;
+    padding: 7px 10px;
+}
+
+prompt {
+    text-color: @blue;
+    background-color: transparent;
+    padding: 0 7px 0 0;
+}
+
+entry {
+    text-color: @fg;
+    background-color: transparent;
+    placeholder: "Search";
+    placeholder-color: @fg-muted;
+}
+
+listview {
+    lines: 5;
+    columns: 1;
+    spacing: 2px;
+    scrollbar: false;
+    background-color: transparent;
+}
+
+element {
+    padding: 6px 8px;
+    border-radius: 3px;
+    background-color: transparent;
+}
+
+element normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element alternate {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected {
+    background-color: @selected-bg;
+    text-color: @fg;
+    border: 1px;
+    border-color: @blue-light;
+}
+
+element urgent {
+    background-color: @selected-bg;
+    text-color: @fg;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 20px;
+}
+
+message {
+    background-color: @bg-alt;
+    border-radius: 4px;
+    padding: 6px;
+    text-color: @fg-muted;
+}

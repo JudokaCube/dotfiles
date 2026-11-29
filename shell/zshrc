@@ -1,0 +1,18 @@
+# Nord prompt, git completions and optional shell extras.
+export PATH="$HOME/.local/bin:$HOME/.spicetify:$PATH"
+export XDG_DATA_DIRS="$HOME/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+export ZSH="$HOME/.oh-my-zsh"
+ZSH_THEME="robbyrussell"
+plugins=(git)
+if [[ -f "$ZSH/oh-my-zsh.sh" ]]; then
+  source "$ZSH/oh-my-zsh.sh"
+else
+  autoload -Uz compinit && compinit
+  PROMPT='%F{cyan}%~%f ❯ '
+fi
+for plugin in zsh-autosuggestions zsh-syntax-highlighting; do
+  [[ -f /usr/share/zsh/plugins/$plugin/$plugin.zsh ]] && source /usr/share/zsh/plugins/$plugin/$plugin.zsh
+done
+unset plugin
+command -v pokego >/dev/null && pokego --name umbreon -s --no-title
+command -v starship >/dev/null && eval "$(starship init zsh)"
