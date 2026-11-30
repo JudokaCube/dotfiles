@@ -2,10 +2,24 @@
 
 Nord-inspired Linux desktop and terminal configs.
 
-- Hyprland: square windows, light blue borders, launcher, media keys and screenshot menu.
+- Hyprland with **Noctalia**: desktop shell, square windows, light blue borders, launcher, media keys and screenshot menu.
 - Kitty, Zsh/Bash and Starship; optional Oh My Zsh and Umbreon shell art.
 - Rofi, Fuzzel, Qt6, Fastfetch, btop, bottom and CAVA.
 - mpv video settings and uosc colors.
+
+## Requirements
+
+The desktop setup needs **Hyprland with Lua config support and Noctalia**. Noctalia starts automatically from the Hyprland config and provides the desktop shell. Installing these files alone does not install the desktop unless you accept the installer’s package prompts.
+
+| Component | Required apps |
+| --- | --- |
+| Desktop | Hyprland, Noctalia, Kitty, Nautilus, hyprpolkitagent, Qt6ct |
+| Launchers and screenshots | Rofi, Fuzzel, rofimoji, hyprpicker, grimblast, grim, slurp, wl-clipboard |
+| Media and brightness keys | PipeWire/WirePlumber, playerctl, brightnessctl |
+| Shell and fonts | Zsh, Starship, JetBrains Mono Nerd Font; autosuggestions and syntax highlighting |
+| Optional tools | Fastfetch, btop, bottom, CAVA; mpv with uosc; pokego |
+
+The installer offers dependencies for each selected group on Arch-based distros. Noctalia is included in the desktop group. `grimblast-git`, `mpv-uosc` and `pokego-bin` are offered through an existing AUR helper. On other distros, install the equivalent packages first.
 
 ## Install
 
