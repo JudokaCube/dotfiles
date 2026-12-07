@@ -11,37 +11,46 @@ configuration {
     margin: 0;
     padding: 0;
     spacing: 0;
-    highlight: bold underline #88C0D0;
+    highlight: bold #88C0D0;
 }
 window {
-    width: 540px;
+    width: 500px;
     background-color: #2E3440;
     border: 1px;
     border-color: #81A1C1;
     border-radius: 3px;
-    padding: 22px;
+    padding: 18px;
 }
 mainbox {
+    orientation: vertical;
     children: [ inputbar, listview ];
-    spacing: 16px;
+    spacing: 12px;
 }
 inputbar {
+    orientation: horizontal;
     children: [ icon-knight, entry ];
-    spacing: 16px;
-    padding: 0px 0px 16px;
+    spacing: 12px;
+    padding: 4px 12px 14px;
     border: 0px 0px 1px;
 }
 icon-knight {
     filename: "~/.config/rofi/knight.png";
-    size: 40px;
+    size: 28px;
+    expand: false;
+    vertical-align: 0.5;
+    horizontal-align: 0.5;
 }
 entry {
+    expand: true;
     placeholder: "Search…";
     placeholder-color: #81A1C1;
     text-color: #ECEFF4;
     vertical-align: 0.5;
 }
 listview {
+    layout: vertical;
+    flow: vertical;
+    reverse: false;
     lines: 6;
     columns: 1;
     fixed-height: true;
@@ -49,6 +58,7 @@ listview {
     spacing: 4px;
 }
 element {
+    orientation: horizontal;
     children: [ element-text ];
     padding: 10px 12px;
     border: 0px 0px 0px 2px;
@@ -66,9 +76,11 @@ element selected.normal, element selected.active, element selected.urgent {
     border-color: #88C0D0;
 }
 element-text {
+    expand: true;
+    horizontal-align: 0.0;
     text-color: inherit;
     vertical-align: 0.5;
-    highlight: bold underline #88C0D0;
+    highlight: bold #88C0D0;
 }
 message { padding: 10px 0px 0px; }
 textbox { text-color: #81A1C1; }
