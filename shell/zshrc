@@ -14,5 +14,5 @@ for plugin in zsh-autosuggestions zsh-syntax-highlighting; do
   [[ -f /usr/share/zsh/plugins/$plugin/$plugin.zsh ]] && source /usr/share/zsh/plugins/$plugin/$plugin.zsh
 done
 unset plugin
-command -v pokego >/dev/null && pokego --name umbreon -s --no-title
+command -v pokego >/dev/null && pokego --name mew -s --no-title
 command -v starship >/dev/null && eval "$(starship init zsh)"

@@ -30,7 +30,7 @@ choose() {
 }
 choose 'Zsh, Bash and Starship' 'zsh starship zsh-autosuggestions zsh-syntax-highlighting' 'pokego-bin' shell/zshrc shell/bashrc shell/bash_profile config/starship.toml
 choose 'Kitty and Nord colors' 'kitty ttf-jetbrains-mono-nerd' '' config/kitty/kitty.conf config/kitty/nord.conf
-choose 'Hyprland + Noctalia desktop, launchers and screenshots' 'noctalia hyprland kitty nautilus rofi fuzzel rofimoji hyprpicker hyprpolkitagent brightnessctl playerctl wireplumber grim slurp wl-clipboard qt6ct ttf-jetbrains-mono-nerd' 'grimblast-git' config/hypr/hyprland.lua config/hypr/hyprland-gui.lua config/hypr/scripts/screenshot-menu.sh config/rofi/config.rasi config/fuzzel/screenshot.ini config/qt6ct/qt6ct.conf config/qt6ct/colors/nord-hollow.conf
+choose 'Hyprland + Noctalia desktop, launchers and screenshots' 'noctalia hyprland kitty nautilus rofi fuzzel rofimoji hyprpicker hyprpolkitagent brightnessctl playerctl wireplumber grim slurp wl-clipboard qt6ct ttf-jetbrains-mono-nerd' 'grimblast-git' config/hypr/hyprland.lua config/hypr/hyprland-gui.lua config/hypr/scripts/screenshot-menu.sh config/rofi/config.rasi config/rofi/knight.png config/fuzzel/screenshot.ini config/qt6ct/qt6ct.conf config/qt6ct/colors/nord-hollow.conf
 choose 'Fastfetch, btop, bottom and CAVA' 'fastfetch btop bottom cava' '' config/fastfetch/config.jsonc config/fastfetch/assets/hollow-knight.png config/btop/btop.conf config/bottom/bottom.toml config/cava/config
 choose 'mpv with uosc settings' 'mpv' 'mpv-uosc' config/mpv/mpv.conf config/mpv/script-opts/uosc.conf config/mpv/scripts/system-uosc.lua
 ((${#files[@]})) || { echo 'Nothing selected.'; exit 0; }

@@ -1,107 +1,74 @@
 configuration {
-    display-drun: "◇";
-    display-run: "◇";
+    show-icons: false;
+    drun-display-format: "{name}";
 }
-
+@theme "/dev/null"
 * {
-    bg:             #2E3440;
-    bg-alt:         #3B4252;
-    fg:             #ECEFF4;
-    fg-muted:       #81A1C1;
-    blue:           #88C0D0;
-    blue-light:     #81A1C1;
-    selected-bg:    #434C5E;
-
+    font: "JetBrainsMono Nerd Font 11";
     background-color: transparent;
-    text-color: @fg;
-
-    font: "JetBrainsMono Nerd Font 10";
+    text-color: #D8DEE9;
+    border-color: #4C566A;
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+    highlight: bold underline #88C0D0;
 }
-
 window {
-    width: 480px;
+    width: 540px;
+    background-color: #2E3440;
     border: 1px;
-    border-color: @blue-light;
-    border-radius: 2px;
-    background-color: @bg;
-    padding: 11px;
+    border-color: #81A1C1;
+    border-radius: 3px;
+    padding: 22px;
 }
-
 mainbox {
     children: [ inputbar, listview ];
-    spacing: 8px;
-    background-color: transparent;
+    spacing: 16px;
 }
-
 inputbar {
-    children: [ prompt, entry ];
-    background-color: @bg-alt;
-    border-radius: 4px;
-    padding: 7px 10px;
+    children: [ icon-knight, entry ];
+    spacing: 16px;
+    padding: 0px 0px 16px;
+    border: 0px 0px 1px;
 }
-
-prompt {
-    text-color: @blue;
-    background-color: transparent;
-    padding: 0 7px 0 0;
+icon-knight {
+    filename: "~/.config/rofi/knight.png";
+    size: 40px;
 }
-
 entry {
-    text-color: @fg;
-    background-color: transparent;
-    placeholder: "Search applications…";
-    placeholder-color: @fg-muted;
+    placeholder: "Search…";
+    placeholder-color: #81A1C1;
+    text-color: #ECEFF4;
+    vertical-align: 0.5;
 }
-
 listview {
-    lines: 5;
+    lines: 6;
     columns: 1;
-    spacing: 2px;
+    fixed-height: true;
     scrollbar: false;
-    background-color: transparent;
+    spacing: 4px;
 }
-
 element {
-    padding: 6px 8px;
-    border-radius: 3px;
+    children: [ element-text ];
+    padding: 10px 12px;
+    border: 0px 0px 0px 2px;
+    border-color: transparent;
+}
+element normal.normal, element alternate.normal,
+element normal.active, element alternate.active,
+element normal.urgent, element alternate.urgent {
     background-color: transparent;
+    text-color: #D8DEE9;
 }
-
-element normal {
-    background-color: transparent;
-    text-color: @fg;
+element selected.normal, element selected.active, element selected.urgent {
+    background-color: #3B4252;
+    text-color: #ECEFF4;
+    border-color: #88C0D0;
 }
-
-element alternate {
-    background-color: transparent;
-    text-color: @fg;
-}
-
-element selected {
-    background-color: @selected-bg;
-    text-color: @fg;
-    border: 1px;
-    border-color: @blue-light;
-}
-
-element urgent {
-    background-color: @selected-bg;
-    text-color: @fg;
-}
-
 element-text {
-    background-color: transparent;
     text-color: inherit;
+    vertical-align: 0.5;
+    highlight: bold underline #88C0D0;
 }
-
-element-icon {
-    background-color: transparent;
-    size: 20px;
-}
-
-message {
-    background-color: @bg-alt;
-    border-radius: 4px;
-    padding: 6px;
-    text-color: @fg-muted;
-}
+message { padding: 10px 0px 0px; }
+textbox { text-color: #81A1C1; }
