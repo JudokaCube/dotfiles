@@ -38,3 +38,23 @@ Preview without changes: `./install.sh --dry-run`. Use `--target-home /absolute/
 Hyprland requires a version supporting Lua configs. The keyboard layout is Spanish (`es`); edit `~/.config/hypr/hyprland-gui.lua` to change it. Noctalia provides the desktop shell. mpv uses uosc; install the optional package or re-enable `osc` and `osd-bar`. Oh My Zsh is used only if already installed; Zsh works without it.
 
 Browser profiles, accounts, credentials, history, personal files and configs for apps under development are excluded.
+
+## Update an existing PC
+
+Run `./update.sh` from your checkout. It pulls the latest changes and applies Rofi,
+Kitty, Starship, Qt6 colors and Hollow Knight Fastfetch, including both mask images.
+Requires Git and Python 3. It replaces these theme configs, preserves Qt preferences,
+and changes existing `pokego --name umbreon` commands to Mew, keeping their flags.
+Hyprland, monitor/keyboard settings and other shell customizations are left alone.
+No packages are installed. Changed files are backed up under
+`~/.local/state/dotfiles/backups/`.
+
+```sh
+cd ~/dotfiles  # use your checkout's actual path
+git pull --ff-only  # first time: get the new updater
+./update.sh
+```
+
+Preview: `./update.sh --dry-run` (uses the current checkout without pulling).
+Apply offline: `./update.sh --no-pull`.
+Use `--target-home /absolute/path` to apply to another home directory.
