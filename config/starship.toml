@@ -1,6 +1,6 @@
 format = """
-[╭─](#4C566A) $directory$git_branch$git_status$cmd_duration
-[╰─](#4C566A) $character"""
+[◇](#81A1C1) $directory$git_branch$git_status$cmd_duration
+$character"""
 
 [directory]
 style = "bold #ECEFF4"
@@ -20,10 +20,10 @@ format = " [$all_status$ahead_behind]($style)"
 
 [cmd_duration]
 min_time = 2000
-style = "#4C566A"
+style = "#81A1C1"
 format = "  [$duration]($style)"
 
 [character]
-success_symbol = "[❯](#88C0D0)"
+success_symbol = "[❯](#ECEFF4)"
 error_symbol = "[❯](#BF616A)"
 vimcmd_symbol = "[❮](#88C0D0)"

@@ -1,11 +1,16 @@
+configuration {
+    display-drun: "◇";
+    display-run: "◇";
+}
+
 * {
-    bg:             #ECEFF4;
-    bg-alt:         #E5E9F0;
-    fg:             #2E3440;
-    fg-muted:       #4C566A;
-    blue:           #5E81AC;
+    bg:             #2E3440;
+    bg-alt:         #3B4252;
+    fg:             #ECEFF4;
+    fg-muted:       #81A1C1;
+    blue:           #88C0D0;
     blue-light:     #81A1C1;
-    selected-bg:    #D8DEE9;
+    selected-bg:    #434C5E;
 
     background-color: transparent;
     text-color: @fg;
@@ -17,7 +22,7 @@ window {
     width: 480px;
     border: 1px;
     border-color: @blue-light;
-    border-radius: 5px;
+    border-radius: 2px;
     background-color: @bg;
     padding: 11px;
 }
@@ -44,7 +49,7 @@ prompt {
 entry {
     text-color: @fg;
     background-color: transparent;
-    placeholder: "Search";
+    placeholder: "Search applications…";
     placeholder-color: @fg-muted;
 }
 

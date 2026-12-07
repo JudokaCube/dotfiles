@@ -1,10 +1,10 @@
 # dotfiles
 
-Nord-inspired Linux desktop and terminal configs.
+Nord × Hollow Knight desktop and terminal configs: dark surfaces, ivory text and frost-blue accents.
 
 - Hyprland with **Noctalia**: desktop shell, square windows, light blue borders, launcher, media keys and screenshot menu.
 - Kitty, Zsh/Bash and Starship; optional Oh My Zsh and Umbreon shell art.
-- Rofi, Fuzzel, Qt6, Fastfetch, btop, bottom and CAVA.
+- Dark Nord Rofi and Qt6 palette, Hollow Knight Fastfetch with bundled mask artwork, Fuzzel, btop, bottom and CAVA.
 - mpv video settings and uosc colors.
 
 ## Requirements

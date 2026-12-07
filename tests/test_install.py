@@ -18,6 +18,10 @@ class InstallerTests(unittest.TestCase):
             subprocess.run(command,input='y\n'*5+'n\n'*10,text=True,capture_output=True,check=True)
             self.assertTrue((home/'.config/hypr/hyprland.lua').is_file())
             self.assertTrue((home/'.config/mpv/scripts/system-uosc.lua').is_file())
+            palette=home/'.config/qt6ct/colors/nord-hollow.conf'
+            self.assertTrue(palette.is_file())
+            self.assertIn(f'color_scheme_path={palette}', (home/'.config/qt6ct/qt6ct.conf').read_text())
+            self.assertTrue((home/'.config/fastfetch/assets/hollow-knight.png').is_file())
             saved=list((home/'.local/state/dotfiles/backups').glob('*/.zshrc'))
             self.assertEqual(len(saved),1)
             self.assertEqual(saved[0].read_text(),'existing config\n')
